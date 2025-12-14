@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trainer Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Trainer Dashboard</h1>
+        <nav>
+            <a href="trainer-profile.html">Profile</a>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Create New Fitness Plan</h2>
+        <form id="createPlanForm">
+            <input type="text" id="title" placeholder="Plan Title" required>
+            <textarea id="description" placeholder="Plan Description" required></textarea>
+            <input type="number" id="price" placeholder="Price" required>
+            <input type="number" id="duration" placeholder="Duration (days)" required>
+            <button type="submit">Create Plan</button>
+        </form>
+
+        <h2>Your Plans</h2>
+        <div id="trainerPlans" class="flex">
+            <!-- Trainer's plans loaded here -->
+        </div>
+    </div>
+
+    <script src="trainer.js"></script>
+</body>
+</html>

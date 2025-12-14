@@ -1,0 +1,156 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    height: 90vh;
+    background: url("images/images1.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.65);
+    padding: 50px;
+    border-radius: 12px;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #1abc9c;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #16a085;
+}
+
+/* ===== PLANS SECTION ===== */
+.plans-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.plans-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.plans-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* ===== PLAN CARD ===== */
+.plan-card {
+    background: #fff;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.plan-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.plan-card h3 {
+    font-size: 1.4rem;
+    margin: 15px 0 8px;
+}
+
+.plan-card p {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.price {
+    color: #1abc9c;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* ===== TRAINER SECTION ===== */
+.trainer-section {
+    padding: 60px 20px;
+    background: #fff;
+    text-align: center;
+}
+
+.trainer-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.trainer-card {
+    width: 250px;
+    margin: auto;
+}
+
+.trainer-card img {
+    width: 100%;
+    border-radius: 50%;
+    border: 5px solid #1abc9c;
+    margin-bottom: 15px;
+}
+
+.trainer-card h3 {
+    font-size: 1.3rem;
+}
+
+.trainer-card p {
+    color: #777;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .plans-section h2,
+    .trainer-section h2 {
+        font-size: 2rem;
+    }
+}
